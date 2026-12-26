@@ -1,0 +1,23 @@
+:root{--g:#1f5c4a;--p:#c2416f;--soft:#fdf0f4;--mint:#e5f2ec}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:17px/1.6 "Nunito Sans",sans-serif;color:#1d2b26;background:#fff}
+h1,h2,h3{font-family:Fraunces,serif;color:var(--g);line-height:1.2}h1{font-size:clamp(2rem,5vw,3.4rem)}h2{margin-bottom:20px}img{max-width:100%;display:block}a{color:var(--p)}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:10px 4%;background:var(--mint)}
+.logo{width:130px;border-radius:50%}nav{display:flex;gap:24px;margin-left:auto;order:1}nav a{text-decoration:none;font-weight:700;color:var(--g)}header>.rdv{order:2;margin-left:12px}
+#burger{display:none}
+.btn{display:inline-block;background:var(--g);color:#fff;border-radius:24px;padding:8px 16px;text-decoration:none;font-weight:700;cursor:pointer;font-size:.9rem;list-style:none}
+.pink{background:var(--p)}.rdv{position:relative;display:inline-block}.rdv summary::-webkit-details-marker{display:none}
+.rdv>div{position:absolute;z-index:3;top:46px;right:0;display:grid;gap:8px;width:170px;padding:10px;background:#fff;box-shadow:0 6px 20px #0003;border-radius:12px;text-align:center}
+.contact .rdv>div{right:auto;left:0}
+section{padding:56px 5%;max-width:1100px;margin:auto}
+.hero,.contact{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.slogan{font:500 1.5rem Fraunces,serif;color:var(--p);margin:12px 0}
+.slider{overflow:hidden;border-radius:24px}.track{display:flex;transition:transform .7s}.track>*{flex:0 0 100%;min-width:0}
+.reviews .track>*{flex-basis:calc(100%/3);padding:0 8px}.reviews article>*{background:var(--soft);padding:6px 20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{text-decoration:none;background:var(--soft);border-radius:12px;overflow:hidden}.tile h3{padding:10px;font-size:1.05rem;overflow-wrap:anywhere}
+iframe{width:100%;height:340px;border:0;border-radius:12px}
+.row{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center;margin-top:32px}.row img{border-radius:12px}
+footer{background:var(--g);color:#fff;text-align:center;padding:28px}footer a{color:#ffc4d8}
+@media(max-width:760px){.hero,.row,.contact{grid-template-columns:1fr}.grid{gap:8px}.tile h3{font-size:.8rem;padding:6px}.reviews .track>*{flex-basis:100%}
+header{justify-content:space-between}header>.rdv{order:0;margin:0 0 0 auto}
+#burger{display:block;font-size:1.6rem;background:none;border:0;color:var(--g)}
+nav{display:none;position:absolute;top:100%;right:0;margin:0;background:#fff;box-shadow:0 8px 20px #0002;min-width:220px;flex-direction:column;gap:0}nav a{padding:12px 16px}nav.open{display:flex}}
